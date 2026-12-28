@@ -15,7 +15,7 @@ gem "jekyll", "~> 4.3.3"
 # gem "github-pages", group: :jekyll_plugins
 # If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-feed", "~> 0.18"
 end
 
 # git_source(:github) { |portfolio_2024| "https://github.com/#{portfolio_2024}" }
