@@ -1,0 +1,73 @@
+---
+layout: default
+---
+{% assign project = site.data.projects[page.project] %}
+<article class="case-study study">
+  <header class="container case-hero-grid page-section" id="overview" tabindex="-1">
+    <div>
+      <p class="eyebrow">UX case study · {{ project.client }}</p>
+      <h1 class="case-title">{{ page.heading | default: project.title }}</h1>
+      <p class="case-lead">{{ page.lead }}</p>
+      <dl class="study-summary">
+        <div>
+          <dt>My role</dt>
+          <dd>{{ project.role }}</dd>
+        </div>
+        <div>
+          <dt>{% if project.status %}Project status{% else %}Result{% endif %}</dt>
+          <dd>
+            {% if project.status %}
+              {{ project.status }}
+            {% else %}
+              <strong>{{ project.proof_value }}</strong> {{ project.proof_label }}
+            {% endif %}
+          </dd>
+        </div>
+      </dl>
+    </div>
+    {% if page.hero %}
+      <img class="study-cover" src="{{ page.hero | relative_url }}" alt="{{ page.hero_alt }}"
+        width="{{ page.hero_width }}" height="{{ page.hero_height }}" fetchpriority="high" />
+    {% else %}
+      <img class="study-cover" src="{{ project.image | relative_url }}" alt="{{ project.image_alt }}"
+        {% if project.large_image %}
+        srcset="{{ project.image | relative_url }} {{ project.width }}w, {{ project.large_image | relative_url }} {{ project.large_width }}w"
+        sizes="(min-width: 48rem) 50vw, calc(100vw - 2rem)"
+        {% endif %}
+        width="{{ project.width }}" height="{{ project.height }}" fetchpriority="high" />
+    {% endif %}
+  </header>
+
+  <nav class="study-nav" aria-label="Case study">
+    <div class="container">
+      <a class="study-back" href="{{ '/#work' | relative_url }}">← All projects</a>
+      <button type="button" aria-expanded="false" aria-controls="study-links" hidden>
+        <span>Overview</span>
+        <span class="sr-only"> · Case study contents</span>
+      </button>
+      <div id="study-links">
+        <a href="#overview">Overview</a>
+        <a href="#challenge">Challenge</a>
+        <a href="#research">Research</a>
+        <a href="#design">Design decisions</a>
+        <a href="#solution">{{ page.solution_label | default: 'Final design' }}</a>
+        <a href="#results">{{ page.results_label | default: 'Results' }}</a>
+        <a href="#reflection">Reflection</a>
+      </div>
+    </div>
+  </nav>
+
+  <dl class="container study-facts">
+    {% for item in page.project_details %}
+      <div>
+        <dt>{{ item[0] | escape }}</dt>
+        <dd>{{ item[1] | escape }}</dd>
+      </div>
+    {% endfor %}
+  </dl>
+
+  {{ content }}
+
+  {% include next-project.html project=page.next_project %}
+</article>
+<script type="module" src="{{ '/assets/js/study-navigation.js' | relative_url }}"></script>

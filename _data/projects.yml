@@ -1,0 +1,79 @@
+promotions:
+  title: Accenture Promotions
+  url: /accenture-promotions.html
+  image: /assets/images/work_1_md_promo.webp
+  width: 700
+  height: 466
+  image_alt: Accenture Promotions search and filtering interface
+  type: UX research · UI design · Frontend
+  role: UX researcher, UI designer and frontend developer
+  client: Accenture
+  summary: A global promotions search experience designed to keep a dataset of up to 100,000 employees fast, secure and easy to navigate.
+  proof_value: 160k
+  proof_label: views in one week
+  outcome: Ten familiar multi-select filters and a maintainable seven-step publishing workflow helped set a new internal benchmark.
+
+onboarding:
+  title: Accenture Onboarding Hub
+  url: /case-study-2.html
+  image: /assets/images/work_2_md_newjoin.webp
+  width: 700
+  height: 700
+  image_alt: Accenture Onboarding Hub interface
+  type: UX research · Information architecture · UI design
+  role: UX researcher and UI designer
+  client: Accenture
+  summary: A centralised onboarding hub that replaced scattered links with a clearer, self-service journey for new joiners.
+  proof_value: 2 hours
+  proof_label: saved per new joiner on average
+  outcome: Research-led information architecture improved satisfaction and gave other regional teams a reusable model.
+
+candidate_form:
+  title: Senior MDs Candidate Form
+  url: /case-study-3.html
+  image: /assets/images/work_3_md_smd.webp
+  width: 700
+  height: 590
+  image_alt: Senior MDs Candidate Form interface
+  type: UX design · Interaction design · Power Apps
+  role: UX designer, interaction designer and Power Apps developer
+  client: Accenture
+  summary: A guided submission flow that replaced a manual PowerPoint process for senior leadership candidates and support teams.
+  proof_value: 75%
+  proof_label: reduction in support workload
+  outcome: The form reduced instructions and rework while preserving candidate input during unreliable connections.
+
+community:
+  title: Community Website Redesign
+  url: /aa-fellowship-redesign.html
+  image: /assets/images/work_4_md_aa-full-640.webp
+  large_image: /assets/images/work_4_md_aa-full.webp
+  large_width: 1920
+  width: 640
+  height: 386
+  image_alt: Community support website redesign
+  type: UX research · UI design · CMS
+  role: UX researcher, UI designer and CMS developer
+  client: AA Fellowship
+  summary: A research-led redesign that made meeting information easier to find for people with varied digital confidence.
+  proof_value: 53%
+  proof_label: of page views on mobile
+  outcome: The site strengthened community participation and became a reference for other Polish-speaking groups in Europe.
+
+magazine:
+  title: Zdrój magazine portal redesign
+  url: /magazine-portal-redesign.html
+  before_image: /assets/images/zdroj-before.webp
+  before_width: 800
+  before_height: 2662
+  before_alt: Original homepage with a large banner and magazine cover
+  image: /assets/images/work_5b_full.webp
+  width: 1400
+  height: 928
+  image_alt: Proposed homepage with a featured story and article previews
+  type: UX research · Information architecture · UI design
+  role: UX researcher and UI designer
+  client: AA Fellowship
+  summary: A clearer digital publication structure for readers seeking practical support and long-form magazine content.
+  status: Prototype reviewed by stakeholders
+  outcome: Surveys, interviews and analytics informed a new architecture, wireframes and prototype that received positive stakeholder feedback.

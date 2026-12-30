@@ -1,0 +1,61 @@
+{% assign project = include.project %}
+<article class="project-card{% if project.before_image %} project-card-wide{% endif %}">
+  {% if project.before_image %}
+    <div class="project-comparison">
+      <figure>
+        <figcaption>Before</figcaption>
+        <img
+          src="{{ project.before_image | relative_url }}"
+          alt="{{ project.before_alt }}"
+          width="{{ project.before_width }}"
+          height="{{ project.before_height }}"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+      <figure>
+        <figcaption>Proposed redesign</figcaption>
+        <div class="prototype-preview">
+          <img
+            src="{{ project.image | relative_url }}"
+            alt="{{ project.image_alt }}"
+            width="{{ project.width }}"
+            height="{{ project.height }}"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </figure>
+    </div>
+  {% else %}
+    <img
+      src="{{ project.image | relative_url }}"
+      {% if project.large_image %}
+      srcset="{{ project.image | relative_url }} {{ project.width }}w, {{ project.large_image | relative_url }} {{ project.large_width }}w"
+      sizes="(min-width: 78rem) 37.25rem, (min-width: 48rem) 48vw, calc(100vw - 2rem)"
+      {% endif %}
+      alt="{{ project.image_alt }}"
+      width="{{ project.width }}"
+      height="{{ project.height }}"
+      loading="lazy"
+      decoding="async"
+    />
+  {% endif %}
+
+  <div class="project-body">
+    <p class="project-type">{{ project.type }}</p>
+    <h3>{{ project.title }}</h3>
+    <p class="project-proof-point">
+      {% if project.status %}
+        {{ project.status }}
+      {% else %}
+        <strong>{{ project.proof_value }}</strong> {{ project.proof_label }}
+      {% endif %}
+    </p>
+    <p class="project-summary">{{ project.summary }}</p>
+    <a class="project-link" href="{{ project.url | relative_url }}">
+      View case study<span class="sr-only"> for {{ project.title }}</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</article>

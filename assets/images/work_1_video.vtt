@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.160
+Loading promotions every quarter, we have decided to divide
+
+00:00:06.160 --> 00:00:11.420
+into two sections for leadership and for levels 12
+
+00:00:11.420 --> 00:00:16.680
+to 5. Due to confidentiality reasons, the
+
+00:00:16.680 --> 00:00:22.900
+text fields are blurred out. We can search by name,
+
+00:00:24.900 --> 00:00:27.960
+which already limited the number of results.
+
+00:00:30.000 --> 00:00:35.100
+We can use filters, which are multi-select filters,
+
+00:00:36.080 --> 00:00:39.380
+interdependent on all other.
+
+00:00:40.840 --> 00:00:48.180
+So if I choose maybe two industries over here and
+
+00:00:48.180 --> 00:00:53.260
+maybe one service here, we already see this
+
+00:00:53.260 --> 00:00:54.740
+dropdown is greyed out, meaning
+
+00:00:56.360 --> 00:01:01.920
+that option is not available in the search results. And
+
+00:01:01.920 --> 00:01:03.820
+I can even choose one of the countries here.
+
+00:01:04.760 --> 00:01:10.300
+Another one became inactive, which means no
+
+00:01:10.300 --> 00:01:14.680
+enterprise functions are available in the search results, just one
+
+00:01:14.680 --> 00:01:15.520
+available here.
+
+00:01:16.380 --> 00:01:22.340
+I can reset the filters. And if
+
+00:01:22.340 --> 00:01:29.580
+I found something missing, I can add my
+
+00:01:29.580 --> 00:01:33.720
+own feedback, which actually is done in Power Apps.
+
+00:01:35.040 --> 00:01:41.080
+And it can be sent only when the field is filled out. This
+
+00:01:41.080 --> 00:01:46.220
+one actually has been already submitted, so for people
+
+00:01:46.220 --> 00:01:51.480
+visiting first time, this form will be ready to be submitted.
+

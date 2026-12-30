@@ -1,0 +1,179 @@
+WEBVTT
+
+00:00:01.740 --> 00:00:08.620
+Here is the Senior Managing Director candidate form. With
+
+00:00:08.620 --> 00:00:14.820
+the welcome screen starting, we can go to the form. Top
+
+00:00:14.820 --> 00:00:19.700
+message says, thank you for the submission. Your existing record
+
+00:00:19.700 --> 00:00:24.880
+is here. Meaning, I already entered some data
+
+00:00:24.880 --> 00:00:29.860
+here before and planned to come back to continue filling.
+
+00:00:32.420 --> 00:00:37.380
+The first two rows here are already pre-filled. They are pulled from
+
+00:00:37.380 --> 00:00:42.740
+SharePoint list. Here we have dropdown, also
+
+00:00:42.740 --> 00:00:47.760
+data pulled from SharePoint list. This is multi-selection with extra
+
+00:00:47.760 --> 00:00:53.340
+reminder of options chosen in
+
+00:00:53.340 --> 00:00:58.160
+case the name itself doesn't fit here in the dropdown.
+
+00:00:58.160 --> 00:01:03.180
+The short description below will clarify exactly what
+
+00:01:03.180 --> 00:01:08.940
+user has chosen. This is another usability heuristic, the
+
+00:01:08.940 --> 00:01:14.980
+memorability. Another one is the image.
+
+00:01:14.980 --> 00:01:20.380
+Originally it's pulled either from the SharePoint system or
+
+00:01:20.380 --> 00:01:25.920
+from the folder that contains users images already
+
+00:01:25.920 --> 00:01:28.460
+uploaded by the support team.
+
+00:01:28.860 --> 00:01:34.580
+I can choose my own new image if I decide so and
+
+00:01:34.580 --> 00:01:39.620
+then it will be replaced here. All options here
+
+00:01:39.620 --> 00:01:42.620
+have limited capacity of characters.
+
+00:01:42.620 --> 00:01:47.720
+While typing, the characters
+
+00:01:47.720 --> 00:01:54.600
+counter will remind how many I have left. Support
+
+00:01:54.600 --> 00:01:59.240
+team asks not to use draft with copilot.
+
+00:01:59.240 --> 00:02:04.480
+We have these repeating messages as it seemed.
+
+00:02:05.400 --> 00:02:08.080
+It was constantly being used.
+
+00:02:10.340 --> 00:02:14.700
+There's a couple of sections. This is all the requirements by the
+
+00:02:14.700 --> 00:02:19.940
+support team. Each of them have some hint text in
+
+00:02:19.940 --> 00:02:20.920
+the field.
+
+00:02:22.040 --> 00:02:27.460
+Also in the icons themselves, some
+
+00:02:27.460 --> 00:02:30.420
+extra information and guidelines on how to fill the fields.
+
+00:02:34.360 --> 00:02:39.540
+The very bottom have a save and submit. Once I do it,
+
+00:02:40.240 --> 00:02:44.860
+the form is processing the submission into the SharePoint list.
+
+00:02:47.280 --> 00:02:51.860
+The form seems to be not complete. I have an option to return to
+
+00:02:51.860 --> 00:02:56.980
+form or just log out. Let's return and see what
+
+00:02:56.980 --> 00:02:57.260
+happens.
+
+00:02:57.860 --> 00:03:03.900
+We forgot to fill out this field. I'll just put
+
+00:03:03.900 --> 00:03:08.060
+some text. I'll save and submit.
+
+00:03:08.060 --> 00:03:14.360
+Here we have that the form was completed correctly. The
+
+00:03:14.360 --> 00:03:19.280
+user can still come back at a future time and edit the form as per
+
+00:03:19.280 --> 00:03:20.440
+the wish.
+
+00:03:21.540 --> 00:03:26.580
+It will be reflected later on in the form.
+
+00:03:28.220 --> 00:03:33.260
+Because many users voiced that it would be
+
+00:03:33.260 --> 00:03:35.000
+very beneficial to request PDF.
+
+00:03:36.800 --> 00:03:41.840
+Hence we created this button and the functionality through Power
+
+00:03:41.840 --> 00:03:47.080
+Automate to generate the whole form being created
+
+00:03:47.080 --> 00:03:48.100
+in the form of PDF.
+
+00:03:49.300 --> 00:03:55.220
+Now what happened is an email with an attachment has
+
+00:03:55.220 --> 00:03:59.000
+been just sent into my mailbox. I'm now expecting it to come.
+
+00:04:04.040 --> 00:04:09.660
+The form has arrived as an attachment. I'm
+
+00:04:09.660 --> 00:04:14.800
+opening it now here and we can see it
+
+00:04:14.800 --> 00:04:21.100
+reflects more or less the layout of the form that we've seen in
+
+00:04:21.100 --> 00:04:21.760
+the Power Apps.
+
+00:04:23.180 --> 00:04:28.180
+However, it's more consistent with the layout that's been used by
+
+00:04:28.180 --> 00:04:30.880
+the support team for a few years now.
+
+00:04:35.020 --> 00:04:40.940
+This will be at the future date merged with all other PDFs
+
+00:04:40.940 --> 00:04:45.880
+that are being created by individual users.
+
+00:04:46.740 --> 00:04:51.800
+Merged and, once they're corrected before, will
+
+00:04:51.800 --> 00:04:57.440
+be sent to Accenture CEO Julie Sweet for the review and
+
+00:04:57.440 --> 00:04:58.160
+her team.
+
+00:05:00.240 --> 00:05:03.900
+Successful candidates will get the promotion in the next cycle.
+

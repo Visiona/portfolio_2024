@@ -1,393 +1,122 @@
 ---
-layout: default
+layout: study
+project: candidate_form
+next_project: community
+title: Senior MDs Candidate Form Case Study
+description: How I replaced manual PowerPoint submissions with a guided Power Apps form for Senior Managing Director candidates.
+lead: I redesigned the submission process for Senior Managing Director candidates, replacing a PowerPoint template with a guided form that saves progress.
+project_details:
+  Team: Project manager, project owner, developers and support team
+  Tools: Power Apps, SharePoint, InDesign and Teams
+  Audience: Around 80 candidates, support staff and senior reviewers
 ---
 
+<section class="chapter">
+  <h2 id="challenge" tabindex="-1">The challenge</h2>
+  <p>The initial brief was to redesign a PowerPoint template. The Senior Executive Support team needed to collect input from around 80 candidates and prepare a consistent pack for senior leadership.</p>
+  <p>While reviewing the brief, I realised that much of the work happened before anyone saw the finished slides. Candidates interpreted the fields differently, and the support team spent hours chasing missing details, copying text and fixing layouts.</p>
+</section>
 
-<div class="cover-v1 jarallax overlay" style="background-image: url('/assets/images/work_3_full-lg.png');">
-  <div class="container">
-    <div class="row align-items-center">
-
-      <div class="col-md-8 mx-auto text-center">
-        <h1 class="blog-heading" data-aos="fade-up" data-aos-delay="0">Senior MDs Candidate Form</h1>
-        <!-- <div class="post-meta" data-aos="fade-up" data-aos-delay="100">August 2023</div> -->
-      </div>
-
+<section class="chapter">
+  <h2 id="research" tabindex="-1">Research and findings</h2>
+  <p>I watched the support team prepare candidate packs and interviewed team members about the process. They valued the familiar layout and clear instructions. The biggest opportunity was to change how people entered and checked information while keeping the review pack familiar.</p>
+  <details>
+    <summary>Original PowerPoint template and support team interviews</summary>
+    <div class="evidence">
+      {% include study-image.html file="work_3a_smd-ppt1" width=663 height=371 alt="Original Senior MD PowerPoint template analysis" %}
+      {% include study-image.html file="work_3a_smd-ppt2" width=665 height=372 alt="PowerPoint process analysis" %}
     </div>
+    {% include study-image.html file="work_3_interviews2" width=870 height=473 chart=true small=true style="wide" alt="Support staff valued the clear instructions and familiar PowerPoint layout" %}
+  </details>
+  <h3>Where the work changed</h3>
+  <table class="comparison-table">
+    <thead><tr><th scope="col">Previous process</th><th scope="col">Redesigned process</th></tr></thead>
+    <tbody>
+      <tr><td>Individual PowerPoint submissions</td><td>One guided digital form</td></tr>
+      <tr><td>Manual copying and formatting</td><td>Structured data for a consistent review pack</td></tr>
+      <tr><td>Emails to clarify missing information</td><td>Inline guidance and required fields</td></tr>
+      <tr><td>Resending revised files</td><td>Saving and returning to the same record</td></tr>
+    </tbody>
+  </table>
+  <details>
+    <summary>Compare the original and proposed support team workflows</summary>
+    {% include study-image.html file="work_3_interviews4" width=1847 height=323 small=true style="wide" alt="Support team user flow" %}
+    {% include study-image.html file="work_3_user-flow" width=1847 height=309 small=true style="wide" alt="Proposed support team flow for the new Senior MDs process" %}
+  </details>
+</section>
+
+<section class="chapter">
+  <h2 id="design" tabindex="-1">Design decisions</h2>
+  <h3>Test the constraints of Power Apps early</h3>
+  <p>I chose Power Apps because Accenture employees already had access to it and it connected directly to SharePoint lists. Building a working prototype let me test the platform’s styling and interaction limits early.</p>
+  <p>I ran a design session with designers, developers and the project manager. Testing with stakeholders and candidates over Teams raised questions about word limits, editing saved answers and checking the final document.</p>
+  <details>
+    <summary>Working prototype, design session and usability testing notes</summary>
+    {% include study-image.html file="work_3_mvp" width=1142 height=911 chart=true small=true style="wide" alt="Minimum viable product prototype for the Senior MDs form" %}
+    {% include study-image.html file="work_3_interviews5" width=867 height=647 chart=true small=true style="wide" alt="The team considered shorter fields, preset choices, inline help and editing a saved record" %}
+    {% include study-image.html file="work_3_usability-testing" width=1691 height=308 chart=true small=true style="wide" alt="Testing raised questions about word limits, editing, validation messages and PDF previews" %}
+  </details>
+
+  <h3>Make saved and submitted states distinct</h3>
+  <p>Candidates needed to pause and return without losing work. An incomplete record could be saved, but the form explained which steps remained before submission.</p>
+  <div class="evidence field-states">
+    {% include study-image.html file="work_3_interaction4" width=833 height=356 small=true alt="An incomplete record is saved and candidates can return to the form or log out" %}
+    {% include study-image.html file="work_3_interaction3" width=839 height=240 small=true alt="The PDF request hint uses dark text on a light background" %}
   </div>
+  <h3>Show how much space remains</h3>
+  <p>Answers had to fit the leadership review document. A counter showed the remaining characters as candidates typed, so they could adjust their answers before submitting.</p>
+  <figure class="design-shot counter-demo">
+    <video width="850" height="118" controls playsinline preload="none" aria-label="Character count while typing" poster="/assets/images/work_3_interaction1.webp" src="/assets/images/work_3_interaction1.mp4"></video>
+    <figcaption>The remaining character count updates below the field as text is entered or deleted.</figcaption>
+  </figure>
+  <details>
+    <summary>See how the active field is highlighted</summary>
+    <figure class="design-shot">
+      <video width="850" height="694" controls playsinline preload="none" aria-label="Input focus demonstration" poster="/assets/images/work_3_interaction2.webp" src="/assets/images/work_3_interaction2.mp4"></video>
+      <figcaption>The active field is highlighted so candidates can keep their place while editing.</figcaption>
+    </figure>
+  </details>
+</section>
 
+<section class="chapter">
+  <h2 id="solution" tabindex="-1">Final design</h2>
+  <p>I built the candidate form in Power Apps. Candidates could check prefilled information, edit their answers and request a PDF. Milo created the output in InDesign for HR and senior leadership review.</p>
+  {% include study-image.html file="work_3_smd-flow" width=1868 height=896 small=true style="wide" alt="Final live Senior MDs application flow" %}
+  <details>
+    <summary>Watch the captioned candidate form walkthrough</summary>
+    <figure class="design-shot">
+      <video id="demo" aria-label="Senior MD candidate form walkthrough" controls playsinline preload="none" poster="/assets/images/work_3_smd-presentation-cover.webp">
+        <source src="/assets/images/work_3_smd-presentation.mp4" type="video/mp4" />
+        <track kind="captions" src="/assets/images/work_3_smd-presentation.vtt" srclang="en" label="English" />
+      </video>
+      <figcaption>The walkthrough follows a returning candidate from opening a saved record to checking the PDF received by email.</figcaption>
+    </figure>
+  </details>
+</section>
 
-  <!-- dov -->
-  <a href="#blog-single-section" class="mouse-wrap smoothscroll">
-    <span class="mouse">
-      <span class="scroll"></span>
-    </span>
-    <span class="mouse-label">Scroll</span>
-  </a>
-
-</div>
-<!-- END .cover-v1 -->
-
-
-<div class="unslate_co--section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <p class="mb-5"><span class="font-yellow">My Role:</span> User Experience, Interaction designer, Power Platform
-          Developer<br>
-          <span class="font-yellow">Team size:</span> 6 (Project manager, project owner)<br>
-          <!-- <span class="font-yellow">Timeframe:</span> Jan 2023 - Aug 2023 -->
-        </p>
-        <br><br>
-        <h2 class="heading-h2 mb-4">CONTEXT</h2>
-        <p class="mb-5">The Accenture Senior Executive Support team, collaborating with the CEO Julie Sweet, sought to
-          redesign a Power Point completed by Senior Managing Director candidates. When discussing the initial brief, I
-          realised redesigning wouldn't be an answer to their problem, that a new process would bring a real relief to
-          their challenges. The existing process was cumbersome. Previous process consisted of gathering input from
-          approximately 80 candidates for the Senior Managing Director role at Accenture via a pre-styled PowerPoint
-          template. The slides submitted by applicants required extensive manual editing, resending slides to users, lot
-          of copying and pasting to create polished presentations for final C-suite review and approval. This workflow
-          generated overload in communication between the Support Team and Senior Executives. Since the Accenture CEO
-          was the final reviewer, it was crucial to have the applications well-polished and easy to review.</p>
-        <br><br>
-        <h2 class="heading-h2 mb-3">GOALS</h2>
-        <ul class="mb-5">
-          <li>Create new submission process.</li>
-          <li>Reduce the extensive communication between applicants and support team so the applicants provide exactly
-            what is expected.</li>
-          <li>Simplify user experience for applicants, so they can prepare forms quicker.</li>
-          <li>Simplify & automate process for Support Team.</li>
-          <li>Improve experience for leadership reviewing the candidates forms.</li>
-        </ul>
-      </div>
-      <div class="col-md-4"></div>
-    </div>
+<section class="chapter">
+  <h2 id="results" tabindex="-1">Results</h2>
+  <p>The form reduced the need for detailed instructions and manual corrections. The project team reported a 75% reduction in the Leadership Support Team’s workload compared with the PowerPoint process.</p>
+  <dl class="study-metrics">
+    <div><dt>Reduction in support workload</dt><dd>75%</dd></div>
+    <div><dt>Estimated time saved in the process</dt><dd>≈110 hours</dd></div>
+    <div><dt>Estimated annual savings</dt><dd>€20,000+</dd></div>
+  </dl>
+  <p>Applicants valued being able to return to unfinished work, especially when their connection dropped during travel.</p>
+  <h3>Stakeholder feedback</h3>
+  <div class="case-quotes">
+    <figure class="quote-card">
+      <blockquote>“We partnered with Darek and Milo on creating a new online form to support appointments to Senior Managing Director (SMD). They were both extremely collaborative. They also worked within our timeline and met with us often to ensure they understood the requirements and business need. As a result, they spent many hours designing, testing and implementing for us. They collaborated and contributed outside of their immediate team to add value.”</blockquote>
+      <figcaption>
+        <strong>Shanna F.</strong>
+        <span>Accenture Leadership Appointments</span>
+      </figcaption>
+    </figure>
   </div>
-</div>
+</section>
 
-
-<div class="unslate_co--section section-purple-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">RESEARCH (Support Team oriented)</h2>
-        <p class="mb-3">Before I could design the new application process, it was crucial to thoroughly understand the
-          existing system and its pain points. To achieve this, I analyzed applicant data collected in a detailed
-          PowerPoint presentation. This analysis revealed several issues that needed to be addressed.</p>
-        <br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-4">
-        <p class="mb-5"><img src="/assets/images/work_3a_smd-ppt1.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4">
-        <p class="mb-5"><img src="/assets/images/work_3a_smd-ppt2.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4">
-      </div>
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-2">Field study & user interview</h3>
-        <p class="mb-0">I have interviewed two members of the Support Team to understand the challenges of the current
-          project while observing the process they go through from the start to the end of preparing ppt for candidates
-          and when these are completed, then observing the process of managing the completed slides when they
-          extensively edit them and merge into one presentation that would normally go to CEO for review. Here is a
-          sample of some questions I asked:</p>
-        <ul>
-          <li>What do you see as the primary function of the ppt slides is?</li>
-          <li>What do you like about the existing process (bright sides)?</li>
-          <li>What don’t you like about the existing process (pain points)?</li>
-          <li>What improvements could be made to make this process easier or better?</li>
-          <li>How long do you expect the whole project to take, what are the stages?</li>
-          <li>Please walk me through the process form the beginning of preparing the Power Point slides, through
-            completion up to preparing completed forms for CEO.</li>
-        </ul>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_3_interviews2.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_3_interviews3.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-      <div class="col-md-12">
-        <h3 class="heading-h3 mb-2">USER FLOW (Support Team)</h3>
-        <p class="mb-5"><img src="/assets/images/work_3_interviews4.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-      <div class="col-md-6">
-        <h3 class="heading-h3 mb-2">DESIGN THINKING SESSIONS</h3>
-        <p class="mb-0">I organized a brainstorming session with several designers, developers, and a project manager.
-          From this session, we developed several ideas that were later translated into prototypes.</p>
-        <p class="mb-5"><img src="/assets/images/work_3_interviews5.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6"></div>
-    </div>
-  </div>
-</div>
-
-
-<div class="unslate_co--section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">MINIMUM VIABLE PRODUCT SOLUTION</h2>
-        <p class="mb-5">The technology I’ve chosen was already available freely to all Accenture employees - Power Apps.
-          It was more efficient to build it directly there rather design wireframes and be surprised by Power Apps
-          styling limitations. The live prototype was also already connected to SharePoint List to store data from the
-          form. </p>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-8">
-        <p class="mb-5"><img src="/assets/images/work_3_mvp.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4">
-      </div>
-
-
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4 mt-5">PROPOSED FLOW (for Support Team)</h2>
-        <p class="mb-5">All the ideas before helped to draft new flow, identify technologies we would use.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-12">
-        <p class="mb-3"><img src="/assets/images/work_3_user-flow.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4 mt-5">USABILITY TESTING OF MVP <br>(Support Team & User)</h2>
-        <p class="mb-5">I met again with the stakeholders to test with them new interactive prototype, observe how they
-          use it and the new process. Although they loved the new process, here are some points raised for next
-          iteration and based on testing it and two of the candidates via unmoderated remote session on MS Teams.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-12">
-        <p class="mb-3"><img src="/assets/images/work_3_usability-testing.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-
-
-<div class="unslate_co--section section-purple-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">HIGH FIDELITY PROTOTYPE & INTERACTION</h2>
-        <p class="mb-4">Here are some features incorporated into the prototype based on the wireframe-testing results.
-        </p>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-6">
-        <p class="mb-3"><img src="/assets/images/work_3_interaction4.png" alt="Image" class="img-fluid"></p>
-        <p class="mb-5">
-          <span class="mark-yellow">Usability heuristics</span> at every step: <span class="mark-yellow">Error
-            Prevention</span> while form is not completed, it is saved, can be edited now or later; <span
-            class="mark-yellow">User Control</span> though control over
-          unwanted actions, <span class="mark-yellow">Minimalism</span> of read content, <span
-            class="mark-yellow">Consistency</span>
-        </p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-3"><img src="/assets/images/work_3_interaction3.png" alt="Image" class="img-fluid"></p>
-        <p class="mb-5">High color contrast ratio of 19:6 and AAA compliance ensure excellent readability and usability
-          for all users, including those with visual impairments. This makes it easy to navigate and quickly access
-          information, especially for users in a rush.</p>
-      </div>
-
-
-      <div class="col-md-4">
-        <p class="mb-3"><img src="/assets/images/work_3_interaction2.gif" alt="Image" class="img-fluid"></p>
-        <p>Enhanced accessibility and usability by showing the text field's border highlighted on focus, during typing,
-          and when inactive, making it clear and intuitive for users to interact with the input area.</p>
-      </div>
-      <div class="col-md-8">
-        <p class="mb-3"><img src="/assets/images/work_3_interaction1.gif" alt="Image" class="img-fluid"></p>
-        <p class="mb-3">
-          Visibility of System Status Heuristic - tracking remaining characters in all text fields for candidates, gives
-          more control over content size to Support Team and helps candidates draft their answers better.
-        </p>
-      </div>
-
-
-
-    </div>
-  </div>
-</div>
-
-
-
-<div class="unslate_co--section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">LIVE APPLICATION</h2>
-        <p class="mb-4">I have arranged brainstorming session with few designers, developers and project manager. Here
-          are few of the ideas that we later translated into prototype.</p>
-
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md12">
-        <p class="mb-5"><img src="/assets/images/work_3_smd-flow.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-    </div>
-  </div>
-</div>
-
-
-
-<div class="unslate_co--section section-counter section-purple-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">RESULTS</h2>
-        <h3 class="heading-h3 mb-2">How the project affected users and the business</h3>
-        <p>The interactive design of the form interface significantly reduced the need for detailed instructions,
-          leading to a 75% decrease in the Leadership Support Team's workload. User feedback was overwhelmingly
-          positive, with many appreciating the form's ease of use and reliability. For example, users noted that
-          whatever they left unfinished in the form, their data remained intact even when their connection dropped
-          during travel. This form has now become a benchmark for similar projects at Accenture.</p>
-        <br><br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="prepend-text">></span>
-            <span class="number number-counter" data-number="20">0</span><span class="small-number">,000</span>
-            <span class="append-text">€</span>
-          </span>
-          <span class="counter-label">per annum saved</span>
-        </div>
-      </div>
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="prepend-text">~</span>
-            <span class="number number-counter" data-number="95">0</span>
-            <span class="append-text">%</span>
-          </span>
-          <span class="counter-label">applicants considered it a huge improvement</span>
-        </div>
-      </div>
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="number number-counter" data-number="100">0</span>
-            <span class="append-text">%</span>
-          </span>
-          <span class="counter-label">of Support Team crew expressed their satisfaction</span>
-        </div>
-      </div>
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="prepend-text">~</span>
-            <span class="number number-counter" data-number="110">0</span>
-            <span class="append-text"></span>
-          </span>
-          <span class="counter-label">hours saved in the process</span>
-        </div>
-      </div>
-
-
-      <div class="col-md-10 mt-5">
-        <br><br>
-        <h3 class="heading-h3 mb-0">Testimonials</h3>
-
-        <div class="testimonial-case">
-          <div class="testimonial-inner-bg">
-            <span class="quote">“</span>
-            <blockquote>
-              I wanted to share my feedback on Milo and Darek as we had a fantastic experience working with both of
-              them. During Q2/Q3 of last year, we partnered with Darek and Milo on creating a new online form to support
-              appointments to Senior Managing Director (SMD).  Darek created an online form for us using PowerApps and
-              Milo created the output using Adobe InDesign. The PowerApps form was used by the candidates themselves
-              and the InDesign product was used by HR, the Business and ultimately Ellyn Shook and Julie Sweet in the
-              form of a two-page candidate template.  They took what was a two page PPT template and built a secure,
-              online form and a slick output file that was created with a few steps in InDesign. This was a new concept
-              and they worked together to help bring our vision
-              to life. They were both extremely collaborative and continued to explore different aspects from a design
-              perspective to help deliver what we needed.  They also worked within our timeline and met with us often to
-              ensure they understood the requirements and business need. As a result, they spent many hours designing,
-              testing and implementing for us.  They collaborated and contributed outside of their immediate team to add
-              value – truly One Accenture.
-            </blockquote>
-          </div>
-
-          <div class="testimonial-author-info">
-            <h3>Shanna F.</h3>
-            <span class="d-block position">Global Employee Relations – Leadership Appointments</span>
-          </div>
-        </div>
-
-      </div>
-      <div class="col-md-2 mt-4">
-      </div>
-
-
-
-    </div>
-  </div>
-</div>
-
-
-
-<div class="unslate_co--section" id="live-site-presentation">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">APP DEMO RECORDING</h2>
-        <p class="mb-5">We conducted an additional round of testing on the high-fidelity prototypes and discussed the
-          findings with stakeholders. After implementing the necessary changes, we built and launched the final site.
-        </p>
-      </div>
-      <div class="col-md-4"></div>
-
-      <!-- <div class="col-md-2"></div> -->
-      <div class="col-md-8">
-        <video controls preload="none" poster="/assets/images/work_3_smd-presentation-cover.png" class="case-video mb-5">
-          <source src="/assets/images/work_3_smd-presentation.mp4" type="video/mp4">
-        </video>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-8">
-        <br><br>
-        <h3 class="heading-h3 mb-0">Confidentiality</h3>
-        <p>Some case studies in this portfolio are under non-disclosure agreements (NDAs). As such, I have masked some
-          information to protect the confidentiality of the projects. Please refrain from sharing this portfolio since
-          it contains some confidential information.</p>
-        <br><br><br><br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-    </div>
-  </div>
-</div>
-
+<section class="chapter">
+  <h2 id="reflection" tabindex="-1">Reflection</h2>
+  <p>The biggest shift was moving from a visual redesign request to a process redesign. Following a submission all the way to senior review showed me where we could remove repetitive work and where the existing format was still useful.</p>
+  <p class="study-note">Some content has been masked to protect confidential business data and candidate information.</p>
+</section>

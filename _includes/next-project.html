@@ -1,0 +1,8 @@
+{% assign next_project = site.data.projects[include.project] %}
+<nav class="container project-pagination" aria-label="More projects">
+  <a class="text-link" href="{{ '/#work' | relative_url }}">← All projects</a>
+  <a class="next-project-card" href="{{ next_project.url | relative_url }}">
+    <span>Next project <span aria-hidden="true">→</span></span>
+    <strong>{{ next_project.title }}</strong>
+  </a>
+</nav>

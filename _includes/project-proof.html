@@ -1,0 +1,39 @@
+{% assign project = site.data.projects[include.project] %}
+{% if project %}
+<section class="project-proof" aria-label="{{ project.title }} project summary">
+  <div class="container project-proof-grid">
+    <div class="project-proof-intro">
+      <p class="eyebrow">Project at a glance</p>
+      <p>{{ project.summary }}</p>
+    </div>
+
+    <dl class="project-proof-facts">
+      <div>
+        <dt>Role</dt>
+        <dd>{{ project.role }}</dd>
+      </div>
+      <div>
+        <dt>Client</dt>
+        <dd>{{ project.client }}</dd>
+      </div>
+      {% for detail in page.project_details %}
+      <div>
+        <dt>{{ detail[0] | escape }}</dt>
+        <dd>{{ detail[1] | escape }}</dd>
+      </div>
+      {% endfor %}
+      {% if project.status %}
+      <div>
+        <dt>Project status</dt>
+        <dd>{{ project.status }}</dd>
+      </div>
+      {% else %}
+      <div>
+        <dt>Result</dt>
+        <dd>{{ project.proof_value }} {{ project.proof_label }}</dd>
+      </div>
+      {% endif %}
+    </dl>
+  </div>
+</section>
+{% endif %}
