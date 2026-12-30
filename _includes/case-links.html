@@ -1,0 +1,7 @@
+<nav class="container case-links" aria-label="Case study">
+  <a href="{{ '/#work' | relative_url }}">← Back to all projects</a>
+  {% if include.research %}<a href="#research">{{ include.research }}</a>{% endif %}
+  {% if include.design %}<a href="#design">{{ include.design }}</a>{% endif %}
+  <a href="#results">{{ include.results }}</a>
+  {% if include.demo %}<a href="#demo">Demo</a>{% endif %}
+</nav>

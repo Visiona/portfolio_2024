@@ -1,161 +1,74 @@
 ---
-layout: default
-title: Magazine Portal Redesign Case Study
-description: UX research, information architecture and interface design case study for a clearer digital magazine and support portal.
+layout: study
+project: magazine
+next_project: promotions
+title: Zdrój Magazine Portal Redesign Case Study
+description: A proposed redesign of Zdrój magazine that separates individual stories, current issues and archived reading.
+hero: /assets/images/work_5_md_zdroj.webp
+hero_alt: Proposed Zdrój homepage on a laptop
+hero_width: 700
+hero_height: 472
+lead: I redesigned the way readers could explore Zdrój, a Polish-language magazine supporting people at different stages of the 12-step journey.
+solution_label: Prototype
+results_label: Status
+project_details:
+  Timeline: Started in 2024
+  Focus: Content structure and readability
+  Deliverables: Sitemap, wireframes and prototype
 ---
 
-<article class="case-study">
-  <section class="case-hero page-section">
-    <div class="container case-hero-grid">
-      <div class="case-hero-copy">
-        <a class="back-link magnetic" href="/#work">← Back to all projects</a>
+<section class="chapter">
+  <h2 id="challenge" tabindex="-1">The challenge</h2>
+  <p>A valuable publication was difficult to explore. The original homepage presented an issue cover and scanned pages in a long sequence. Readers had to scroll through the issue to see what was available, and the newsletter sign-up was near the bottom.</p>
+</section>
 
-        <p class="eyebrow">UX Case Study</p>
-        <h1 class="case-title reveal-heading">Magazine Portal Redesign</h1>
+<section class="chapter">
+  <h2 id="research" tabindex="-1">Research and findings</h2>
+  <p>I used surveys, interviews and basic analytics to understand reading patterns and content expectations. Two tasks shaped the redesign — finding a relevant article and browsing a current or archived issue.</p>
+  <p>The existing hierarchy made it difficult to move between these tasks. I used the findings to reorganise the content, sketch the navigation and build a prototype.</p>
+</section>
 
-        <p class="case-lead reveal-text">
-          A clearer content model and reading experience for a support-focused
-          publication serving people at different stages of the 12-step journey.
-        </p>
+<section class="chapter">
+  <h2 id="design" tabindex="-1">Design decisions</h2>
+  <h3>Show article previews on the homepage</h3>
+  <p>I replaced the large banner and sequence of scanned pages with a featured story and individual article previews. A headline and short introduction help readers decide what to open.</p>
+  <h3>Keep issues together in the reading room</h3>
+  <p>Readers who prefer to browse an issue can open the reading room. The proposed navigation separates the current issue, archived issues and the cover collection.</p>
+</section>
 
-        <div class="tag-row" aria-label="Project categories">
-          <span>UX Research</span>
-          <span>Information Architecture</span>
-          <span>UI Design</span>
-          <span>Prototyping</span>
-        </div>
-      </div>
-
-      <div class="case-hero-media reveal-card">
-        <img
-          src="/assets/images/work_5_md_zdroj.webp"
-          alt="Magazine portal redesign displayed across digital devices"
-          width="700"
-          height="472"
-          loading="eager"
-          fetchpriority="high"
-          decoding="async"
-        />
-      </div>
+<section class="chapter">
+  <h2 id="solution" tabindex="-1">Original site and proposed redesign</h2>
+  <p>Compare the opening of each homepage. Enlarge either preview to inspect the full original page or the proposed homepage and reading room together.</p>
+  <div class="evidence">
+    {% include study-image.html file="zdroj-before" width=800 height=2662 original="jpg" style="original-home" alt="Before · Original Zdrój homepage with a large banner, a magazine cover and a narrow sidebar" %}
+    {% include study-image.html file="work_5b_full" width=1400 height=928 style="proposed-home" alt="Proposal · Homepage with a featured story and three article previews" %}
+  </div>
+  <figure class="reading-detail">
+    <div class="reading-crop">
+      <img src="/assets/images/work_5b_full.webp" width="1400" height="928" loading="lazy"
+        alt="Reading room tabs for the current issue, archived issues and cover collection" />
     </div>
-  </section>
+    <figcaption>
+      <h3>Inside the reading room</h3>
+      <ol>
+        <li><strong>Issue navigation.</strong> Readers can switch between current and past issues at the top of the page.</li>
+        <li><strong>Cover and issue number.</strong> A familiar cover helps readers recognise the edition.</li>
+        <li><strong>Article previews.</strong> Each story has its own headline, introduction and link.</li>
+      </ol>
+    </figcaption>
+  </figure>
+  <details>
+    <summary>View the proposed homepage on a laptop</summary>
+    {% include study-image.html file="work_5a_full" width=1400 height=928 style="wide" alt="Desktop preview of the proposed Zdrój homepage on a laptop" %}
+  </details>
+</section>
 
-  <section class="case-meta-section">
-    <div class="container case-meta-grid">
-      <div>
-        <span>Role</span>
-        <strong>UX Research and UI Design</strong>
-      </div>
-      <div>
-        <span>Client</span>
-        <strong>AA Fellowship</strong>
-      </div>
-      <div>
-        <span>Timeline</span>
-        <strong>2024 · Ongoing</strong>
-      </div>
-      <div>
-        <span>Focus</span>
-        <strong>Content structure and readability</strong>
-      </div>
-    </div>
-  </section>
+<section class="chapter">
+  <h2 id="results" tabindex="-1">Project status</h2>
+  <p>The revised structure and prototype received positive stakeholder feedback. The project is still at the prototype stage. Its effect on readers hasn’t yet been measured.</p>
+</section>
 
-  {% include project-proof.html project="magazine" %}
-
-  <section class="page-section">
-    <div class="container two-column">
-      <div class="content-block reveal-card">
-        <p class="eyebrow">The challenge</p>
-        <h2>A valuable publication was difficult to explore.</h2>
-        <p>
-          The existing magazine website lacked a dependable content hierarchy.
-          Readers had to work too hard to understand what was available, locate
-          relevant support material and move between current and archived
-          content.
-        </p>
-      </div>
-
-      <div class="content-block reveal-card">
-        <p class="eyebrow">Approach</p>
-        <h2>Let user needs define the structure.</h2>
-        <p>
-          Surveys, interviews and basic analytics helped identify reading
-          patterns and content expectations. Those findings informed a new site
-          architecture, wireframes and a prototype designed around clear routes
-          into the publication.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="page-section section-muted">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Design direction</p>
-        <h2>A calmer portal built around reading and discovery.</h2>
-        <p>
-          The proposed design gives editorial content more room, reduces visual
-          competition and creates predictable pathways between topics, issues
-          and support resources.
-        </p>
-      </div>
-
-      <div class="design-gallery design-gallery-two">
-        <figure class="design-shot reveal-card">
-          <img
-            src="/assets/images/work_5a_full.webp"
-            alt="Magazine portal desktop interface concept"
-            width="1400"
-            height="927"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>
-            <strong>Editorial landing experience</strong>
-            <span>Clear hierarchy for featured and recent content.</span>
-          </figcaption>
-        </figure>
-
-        <figure class="design-shot reveal-card">
-          <img
-            src="/assets/images/work_5b_full.webp"
-            alt="Magazine portal responsive interface concept"
-            width="1400"
-            height="927"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>
-            <strong>Responsive content system</strong>
-            <span>Consistent discovery patterns across viewport sizes.</span>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="page-section">
-    <div class="container two-column">
-      <div class="content-block reveal-card">
-        <p class="eyebrow">Current outcome</p>
-        <h2>A stronger foundation before implementation.</h2>
-        <p>
-          The redesigned architecture and prototype have received positive
-          stakeholder feedback. The project remains in progress, with the
-          validated structure providing a practical foundation for content
-          migration and development.
-        </p>
-      </div>
-
-      <a
-        class="next-project-card reveal-card magnetic"
-        href="/accenture-promotions.html"
-      >
-        <span>Next project</span>
-        <strong>Accenture Promotions</strong>
-        <em>View case study →</em>
-      </a>
-    </div>
-  </section>
-</article>
+<section class="chapter">
+  <h2 id="reflection" tabindex="-1">Reflection</h2>
+  <p>The next question is whether readers can find a specific article and return to an older issue without help. I would test both tasks with readers before migrating the archive.</p>
+</section>

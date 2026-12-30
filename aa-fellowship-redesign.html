@@ -1,481 +1,134 @@
 ---
-layout: default
-title: Community Website Redesign Case Study
-description: UX and CMS redesign case study improving navigation, accessibility and trust for a community support website.
+layout: study
+project: community
+next_project: magazine
+title: AA Fellowship Website Redesign Case Study
+heading: AA Fellowship website redesign
+description: How two iterations of a Polish-language website helped people in Ireland find Alcoholics Anonymous meetings.
+lead: I redesigned the Polish-language Alcoholics Anonymous website in Ireland so people could find a local meeting directly on the homepage.
+project_details:
+  Timeline: Started in 2015 · case study dated August 2018
+  Platform: Jimdo
+  Audience: Polish-speaking newcomers, members and professionals in Ireland
 ---
-<div class="cover-v1 jarallax overlay" style="background-image: url('/assets/images/work_4_md_aa-full.png');">
-  <div class="container">
-    <div class="row align-items-center">
 
-      <div class="col-md-8 mx-auto text-center">
-        <h1 class="blog-heading" data-aos="fade-up" data-aos-delay="0">Redesign of Community Website</h1>
-        <div class="post-meta" data-aos="fade-up" data-aos-delay="100">August 2018</div>
-      </div>
+<section class="chapter">
+  <h2 id="challenge" tabindex="-1">The challenge</h2>
+  <p>In 2015, a friend asked me to help the Polish-speaking Alcoholics Anonymous fellowship in Ireland. For someone considering a first meeting, finding a time, location and contact could be the first step towards getting support.</p>
+  <p>Some visitors had limited internet access or little experience online. Different members took over the site every two years, so it also had to be easy to maintain. I kept Jimdo because it was affordable and familiar to members.</p>
+  <details>
+    <summary>Community and platform constraints</summary>
+    <p>The design needed to respect anonymity, each group’s autonomy and the fellowship’s tradition of attraction rather than promotion. I worked with members on the content and used familiar elements from AA publications within Jimdo’s layout and font options.</p>
+  </details>
+</section>
 
+<section class="chapter">
+  <h2 id="research" tabindex="-1">Research and findings</h2>
+  <h3>Version 1.0 · The original site, 2014–2015</h3>
+  <p>I compared AA websites in the USA, the UK and Ireland and surveyed 14 members. Meeting information came up repeatedly. People also asked for a way to contact someone before attending, online support, personal stories and audio material.</p>
+  <details>
+    <summary>Website comparison and survey responses</summary>
+    <p>Monthly visits were the most common frequency, with four of 14 responses. Of the ten people who answered the website preference question, four chose the UK site.</p>
+    <div class="evidence">
+      {% include study-image.html file="work_4_swot" width=818 height=489 small=true alt="SWOT analysis of the original community website" %}
+      {% include study-image.html file="work_4_comparative-analysis" width=765 height=656 alt="Comparison of fellowship websites" %}
+      {% include study-image.html file="work_4_chart1" width=752 height=461 chart=true alt="Monthly visits were the most common response, followed by weekly and twice-monthly visits" %}
+      {% include study-image.html file="work_4_chart2" width=886 height=461 chart=true small=true alt="Four of the ten people who answered this question preferred the UK site" %}
+      {% include study-image.html file="work_4_survey-results1" width=806 height=413 chart=true small=true alt="Respondents requested personal stories and audio and video materials" %}
+      {% include study-image.html file="work_4_survey-results2" width=806 height=413 chart=true small=true alt="First-time visitors wanted contact details and online help" %}
+      {% include study-image.html file="work_4_survey-results3" width=806 height=332 chart=true small=true alt="Meeting information was mentioned more than five times" %}
+      {% include study-image.html file="work_4_survey-results4" width=806 height=332 chart=true small=true alt="Suggestions included better organisation, interactivity and literature reviews" %}
     </div>
+  </details>
+  <details>
+    <summary>Persona, journey to a first meeting and initial sitemap</summary>
+    <p>I mapped the experience of someone looking for help, from deciding to attend a meeting to finding a group and making contact. That journey shaped the first sitemap.</p>
+    {% include study-image.html file="work_4_persona2" width=2321 height=1710 small=true style="wide" alt="Persona representing visitors seeking support" %}
+    {% include study-image.html file="work_4_user-journey" width=3198 height=2298 chart=true small=true style="wide" alt="Journey to finding a local meeting" %}
+    {% include study-image.html file="work_4_sitemap1" width=3734 height=1622 small=true style="wide" alt="Initial hierarchy of pages and meeting information" %}
+  </details>
+
+  <h3>Version 2.0 · A first redesign in July 2015</h3>
+  <p>I reorganised the content around three audiences — newcomers, members and professionals. We launched this version to learn how people used the new structure.</p>
+  <div class="evidence">
+    {% include study-image.html file="work_4_original-site" width=780 height=785 alt="Version 1.0 · Original fellowship homepage" %}
+    {% include study-image.html file="work_4_launch1" width=780 height=785 alt="Version 2.0 · First redesign at launch" %}
   </div>
-
-
-  <!-- dov -->
-  <a href="#blog-single-section" class="mouse-wrap smoothscroll">
-    <span class="mouse">
-      <span class="scroll"></span>
-    </span>
-    <span class="mouse-label">Scroll</span>
-  </a>
-
-</div>
-<!-- END .cover-v1 -->
-
-{% include project-proof.html project="community" %}
-
-<div class="unslate_co--section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <p class="mb-5"><span class="font-yellow">My Role:</span> User Experience Designer, CMS Developer<br>
-          <!-- <span class="font-yellow">Timeframe:</span> Jun 2015 - Aug 2018 -->
-        </p>
-        <br><br>
-        <h2 class="heading-h2 mb-4">CONTEXT</h2>
-        <p class="mb-5">In 2015, I was approached by a friend to assist with the website for a unique Fellowship he was
-          part of: the Polish-speaking Alcoholics Anonymous in Ireland. This organization is a branch of a global group
-          dedicated to supporting individuals facing the challenges of alcoholism through the shared strength, hope, and
-          experience of the 12-step program. Their website serves as an extension of their mission, providing resources
-          and support for their members.</p>
-        <br><br>
-        <h2 class="heading-h2 mb-3">GOALS</h2>
-        <ul class="mb-5">
-          <li>Create a redesigned site that aligns with the latest trends and is optimised for mobile and tablet
-            devices.</li>
-          <li>Restructure the entire information architecture to ensure the content hierarchy meets user needs.</li>
-          <li>Collaborate on creating essential content copy.</li>
-          <li>Make the website user-centered and accessible, supporting AA’s 7th tradition of “Carrying the message to
-            the alcoholic who still suffers.”</li>
-          <li>Position site so it's easy to find via modern search engines and social media</li>
-        </ul>
-        <br><br>
-        <h2 class="heading-h2 mb-3">PROJECT CONSTRAINTS</h2>
-        <p>The website for the Polish-speaking Alcoholics Anonymous in Ireland faces several unique challenges and
-          constraints:</p>
-        <ul class="mb-5">
-          <li><span class="mark-yellow">Rotating Management:</span> The website is managed by different AA members every
-            two years, leading to varying levels of technical familiarity among its overseers.</li>
-          <li><span class="mark-yellow">User Demographics:</span> The users include individuals with limited internet
-            access and beginners in online navigation.</li>
-          <li><span class="mark-yellow">Adherence to AA's 12 Traditions:</span> The website design must align with AA’s
-            principles, such as attraction over promotion, neutrality on external issues, and maintaining anonymity.
-          </li>
-          <li><span class="mark-yellow">Design Guidelines:</span> There are no official AA design style guides, but
-            design choices are limited to the colors and fonts commonly used in AA publications, respecting each group's
-            autonomy.</li>
-          <li><span class="mark-yellow">Platform Limitations:</span> Hosted on Jimdo for cost-effectiveness and
-            user-friendliness, the website faces restrictions in modifying its structure and appearance due to the
-            platform’s constraints.</li>
-        </ul>
-      </div>
-      <div class="col-md-4"></div>
+  <p class="archive-links">
+    <a class="text-link" href="https://web.archive.org/web/20141218221700/http://www.aairlandia.com/">Archived version 1.0</a>
+    <a class="text-link" href="https://web.archive.org/web/20161022124756/http://www.aairlandia.com/">Archived version 2.0</a>
+  </p>
+  <h3>What happened after launch?</h3>
+  <p>Views rose at launch but returned to earlier levels within a few weeks. I used remote usability tests and interviews to check whether people could find a meeting and decide whether to attend. The three audience categories still left visitors with a choice to make before they could see a meeting.</p>
+  <details>
+    <summary>Post-launch testing, affinity map and traffic data</summary>
+    <p>I compared navigation patterns, mapped comments and errors, and reviewed visits to individual pages. The meeting list was the most visited page after the homepage.</p>
+    {% include study-image.html file="work_4_affinity-map" width=1610 height=2718 chart=true small=true style="wide" alt="Affinity map of post-launch research findings" %}
+    <div class="evidence">
+      {% include study-image.html file="work_4_web-analytics-2016" width=1049 height=604 small=true alt="Earlier website analytics recorded 22% of page views on mobile" %}
+      {% include study-image.html file="work_4_web-analytics-2016b" width=597 height=609 alt="The meeting list was the most visited page after the homepage" %}
     </div>
+    {% include study-image.html file="work_4_web-analytics2" width=944 height=537 small=true style="wide" alt="Website analytics after launch" %}
+  </details>
+</section>
+
+<section class="chapter">
+  <h2 id="design" tabindex="-1">Design decisions</h2>
+  <h3>Make the meeting list the starting point</h3>
+  <p>I moved the meetings onto the homepage so newcomers and existing members could use the same route. Each listing brought together the location, meeting time, map and contact details.</p>
+  <details>
+    <summary>Paper prototype and revised sitemap</summary>
+    {% include study-image.html file="work_4_lowfid" width=1622 height=404 small=true style="wide" alt="Paper prototype of the community website" %}
+    {% include study-image.html file="work_4_site-map2" width=3738 height=1701 small=true style="wide" alt="Revised structure following user research" %}
+  </details>
+  <h3>Keep the design familiar and make it warmer</h3>
+  <p>Members found the blue and yellow of version 2.0 cold. I added orange and red inspired by an early edition of AA’s <em>Big Book</em>. The style guide gave incoming editors a consistent set of colours, fonts and controls.</p>
+  <details>
+    <summary>Colour palette, typography and interface elements</summary>
+    <p>I chose Tinos from Jimdo’s available fonts for the main text and Jura for actions and interface elements.</p>
+    {% include study-image.html file="work_4_colors" width=803 height=491 chart=true small=true style="wide" alt="Colour palette for the community website" %}
+    {% include study-image.html file="work_4_typography" width=1383 height=360 chart=true small=true style="wide" alt="Typography and interface elements in the style guide" %}
+  </details>
+</section>
+
+<section class="chapter">
+  <h2 id="solution" tabindex="-1">Version 3.0 · Final design</h2>
+  <p>Visitors could scan the meeting list on their phones, check a location on a map and contact a group directly. A downloadable list also helped people who had limited internet access.</p>
+  <div class="evidence">
+    {% include study-image.html file="work_4_presentation1" width=779 height=1131 style="tall meeting-list" alt="Redesigned community homepage and meeting listings" %}
+    {% include study-image.html file="work_4_presentation3" width=1022 height=776 small=true alt="Desktop view of the redesigned site" %}
   </div>
-</div>
+  {% include study-image.html file="work_4_presentation2" width=1416 height=780 small=true style="wide" alt="Mobile views of meeting details and map" %}
+  <p><a class="text-link" href="https://www.aairlandia.com/">Visit the current fellowship website</a></p>
+</section>
 
-
-<div class="unslate_co--section section-blue-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">RESEARCH</h2>
-        <h3 class="heading-h3 mb-2">Comparative Benchmarking</h3>
-        <p class="mb-3">I conducted evaluation of the websites of Alcoholics Anonymous chapters in the USA, UK &
-          Ireland, with the aim of identifying best practices and areas for improvement for the Polish-speaking minority
-          AA website in Ireland.</p>
-        <br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_4_swot.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_4_comparative-analysis.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-4 mt-5">Web Analytics of current site</h3>
-        <p class="mb-3">To gain insights into user engagement and behavior on the current Polish-speaking AA website in
-          Ireland, I conducted a thorough web analytics assessment. </p>
-
-      </div>
-      <div class="col-md-4"></div>
-      <div class="col-md-8">
-        <p class="mb-5"><img src="/assets/images/work_4_web-analytics-2016.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4">
-        <p class="mb-5"><img src="/assets/images/work_4_web-analytics-2016b.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-2">Survey</h3>
-        <p class="mb-3">To further understand the needs and preferences of the Polish-speaking AA community in Ireland,
-          I conducted a comprehensive user survey with 14 participants. Here is a sample of results:</p>
-      </div>
-      <div class="col-md-4"></div>
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_4_chart1.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5 mt-2"><img src="/assets/images/work_4_chart2.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_4_survey-results1.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5 mt-2"><img src="/assets/images/work_4_survey-results2.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="/assets/images/work_4_survey-results3.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5 mt-2"><img src="/assets/images/work_4_survey-results4.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-    </div>
+<section class="chapter">
+  <h2 id="results" tabindex="-1">Results</h2>
+  <p>The traffic report covers August 2016 to December 2018, spanning the transition to version 3.0. Mobile devices accounted for more than half of all page views. The figures below cover the entire reporting period.</p>
+  <dl class="study-metrics">
+    <div><dt>Visitors</dt><dd>23,508</dd></div>
+    <div><dt>Page views</dt><dd>36,704</dd></div>
+    <div><dt>Share of page views on mobile</dt><dd>53%</dd></div>
+  </dl>
+  <details>
+    <summary>Monthly traffic across the redesign</summary>
+    {% include study-image.html file="work_4_stats-results" width=785 height=423 chart=true style="wide" alt="Traffic from August 2016 to December 2018, with a rise in visits during 2018" %}
+  </details>
+  <p>More members became involved in creating content. Other Polish-speaking AA groups across Europe asked about reusing the design for their own sites.</p>
+  <h3>Community feedback</h3>
+  <div class="case-quotes">
+    <figure class="quote-card">
+      <blockquote>“Darek did a great job. I only hear good things about it from others visiting the site.”</blockquote>
+      <figcaption><strong>Fellowship member</strong></figcaption>
+    </figure>
+    <figure class="quote-card">
+      <blockquote>“They all are in awe about our site and commend us greatly, asking about copying some ideas.”</blockquote>
+      <figcaption><strong>Fellowship member</strong></figcaption>
+    </figure>
   </div>
-</div>
-
-
-<div class="unslate_co--section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">PERSONA</h2>
-        <p class="mb-3">This persona is based on findings from surveys and interviews I had with users. It represent the
-          key segments of our audience, highlighting their goals, pain points, and behaviors.</p>
-          <br>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-10">
-        <p class="mb-5"><img src="/assets/images/work_4_persona2.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-2"></div>
-
-
-
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">USER JOURNEY</h2>
-        <p class="mb-3">As users navigate the Alcoholics Anonymous website, they experience a journey that gradually transitions from initial exploration to deeper engagement, with resources and support that align with each step of their recovery path.        </p>
-
-        <br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-12">
-        <p class="mb-5"><img src="/assets/images/work_4_user-journey.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">SITE MAP</h2>
-        <p class="mb-3">The site map was crafted through a detailed UX process that focused on understanding user needs and ensuring intuitive navigation. By mapping out the site structure, I aimed to create a clear and accessible path for users to find the support and information they need.</p>
-        <br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-12">
-        <p class="mb-5"><img src="/assets/images/work_4_sitemap1.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-
-<div class="unslate_co--section section-blue-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-10">
-        <br><br>
-        <h2 class="heading-h2 mb-4">PAPER PROTOTYPE & LAUNCH OF THE WEBSITE 2.0</h2>
-        <h3 class="heading-h3 mb-2">Sketched Prototypes</h3>
-        <p class="mb-4">Building on research insights and the resulting site map, I drafted a new website design focused on significantly enhancing the user experience. The main improvements include drastically simplified navigation, streamlined into three key areas—newcomers, members, and professionals—along with a reorganization of subsites and the merging and re-categorization of content into more relevant and intuitive categories.</p>
-      </div>
-      <div class="col-md-2"></div>
-
-      <div class="col-md-12">
-        <p class="mb-4"><img src="assets/images/work_4_lowfid.png" alt="Image" class="img-fluid"></p>
-        <br>
-        <br>
-      </div>
-
-
-      <div class="col-md-6">
-        <h3 class="mb-4 heading-h3">AAIrlandia Website 2.0</h3>
-        <p class="mb-4">The site was launched in 2015 temporarily to better understand users</p>
-        <p class="mb-3"><img src="assets/images/work_4_launch1.png" alt="Image" class="img-fluid"></p>
-        <a href="https://web.archive.org/web/20161022124756/http://www.aairlandia.com/" target="_blank" class="btn btn-outline-pill btn-custom-light">VIEW SAMPLE</a>
-      </div>
-      <div class="col-md-6">
-        <h3 class="mb-4 heading-h3">AAIrlandia Website 1.0</h3>
-        <p class="mb-4">This original site version was live 2014 - 2015 before I started redesigning it</p>
-        <p class="mb-3"><img src="assets/images/work_4_original-site.png" alt="Image" class="img-fluid"></p>
-        <a href="https://web.archive.org/web/20141218221700/http://www.aairlandia.com/" target="_blank" class="btn btn-outline-pill btn-custom-light">VIEW SAMPLE</a>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-
-
-<div class="unslate_co--section section-black-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <br><br>
-        <h2 class="heading-h2 mb-4">POST LAUNCH RESEARCH</h2>
-        <h3 class="heading-h3 mb-2">Usability testing</h3>
-        <p class="mb-3">In this UX research phase, I aimed to evaluate the effectiveness of the new Alcoholics Anonymous website in meeting user needs and expectations.</p>
-        The primary objectives of the study were:
-        <ul>
-          <li>determine whether users could easily find the information they were seeking</li>
-          <li>assess whether the list of meetings met user expectations</li>
-          <li>gauge if the website effectively motivated users to attend meetings</li>
-          <li>observe user behavior and navigation patterns to identify any pain points or barriers to a smooth experience.</li>
-        </ul>
-
-        <p class="mb-3">To achieve these goals, I conducted a series of A/B tests, unmoderated remote usability testing, and in-depth user interviews. These methods allowed me to gather both quantitative and qualitative data, providing a comprehensive understanding of user satisfaction, the efficiency of the website, and its ability to attract newcomers while serving the informational needs of existing members of the Fellowship. Most present in below affinity map:</p>
-          
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-12">
-        <p class="mb-5"><img src="assets/images/work_4_affinity-map.png" alt="Image" class="img-fluid"></p>
-      </div>
-      
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-4 mt-5">Web Analytics of website 2.0</h3>
-        <p class="mb-3">The launch in July 2015 initially attracted a surge of views, but within a few weeks, overall visit statistics returned to pre-launch levels. Further analysis indicated that the simplified three-category navigation may have contributed to user confusion, as reflected in some of the key performance metrics.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-8">
-        <p class="mb-5"><img src="assets/images/work_4_web-analytics2.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4">
-      </div>
-
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-4 mt-5">New Sitemap</h3>
-        <p class="mb-3">The launch in July 2015 initially attracted a surge of views, but within a few weeks, overall visit statistics returned to pre-launch levels. Further analysis indicated that the simplified three-category navigation may have contributed to user confusion, as reflected in some of the key performance metrics.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-12">
-        <p class="mb-5"><img src="assets/images/work_4_site-map2.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-
-    </div>
-  </div>
-</div>
-
-<div class="unslate_co--section section-counter section-blue-bg">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">STYLE GUIDE</h2>
-        <p>After addressing the issues identified in the wireframes, we developed a style guide to establish the app's visual identity and design guidelines. This ensured a consistent, scalable, and flexible layout, making it easier to design and update elements as needed.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-4 mt-5">Colours</h3>
-        <p class="mb-5">The AA Fellowship does not have established brand styles, so I chose colors that closely relate to its identity, specifically blue and yellow, which are featured on the covers of the "Big Book"—a central text in AA. Based on feedback indicating that the blue and yellow scheme in Website 2.0 conveyed a somber and cold impression, I decided to incorporate additional orange and red hues from the original 1940s edition of the book. This adjustment not only adds warmth to the design but also maintains visual consistency with other AA sites worldwide.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="assets/images/work_4_colors.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6"></div>
-
-
-
-      <div class="col-md-8">
-        <h3 class="heading-h3 mb-4 mt-5">Typography & UI elements</h3>
-        <p class="mb-5">I decided to retain the Jimdo CMS for the site due to its cost-effectiveness, ease of maintenance, and familiarity among some AA members. This platform offered a limited selection of fonts, with Tinos being one of the available options. Tinos is a web-friendly, browser-compatible, and open-source font that includes Polish glyphs and ensures readability and legibility. Despite offering only Regular and Bold styles, Tinos contributes to visual consistency and simplicity in maintenance, particularly for users without a design background. Additionally, its unique characteristics enhance the site's individuality.</p>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-8">
-        <p class="mb-5"><img src="assets/images/work_4_typography.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-4"></div>
-
-    </div>
-  </div>
-</div>
-
-
-
-
-<div class="unslate_co--section section-counter">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-4">RESULTS</h2>
-        <h3 class="heading-h3 mb-2">Impact and Achievements Post-Launch</h3>
-        <p>Two years following the launch of Website 3.0, traffic and user engagement significantly exceeded expectations. The site’s enhanced responsiveness, including a tailored mobile version, contributed to a marked increase in mobile visits. The innovative approach taken for the AA site—integrating all AA meetings directly on the homepage—set a precedent, as this solution uniquely positions meetings as the primary tool for individuals seeking support and for AA's mission delivery.</p>
-
-          <p>The Polish-speaking AA community in Ireland received numerous inquiries from other Polish-speaking regional groups across Europe, seeking permission to replicate the website's successful model, such as aaaustria.com.</p>
-          
-          <p>Since the website's launch, fellowship members have become more engaged in content creation, fostering stronger cooperation among groups in Ireland. The platform has also enhanced technological connectivity and continues to attract increasing visitor numbers each quarter, as demonstrated by the ongoing metrics.</p>
-        <br><br>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-7">
-        <p class="mb-5"><img src="assets/images/work_4_stats-results.png" alt="Image" class="img-fluid"></p>
-        <br><br>
-      </div>
-      <div class="col-md-5"></div>
-      
-
-
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="prepend-text">~</span>
-            <span class="number number-counter" data-number="3">0</span><span class="small-number">00</span>
-            <span class="append-text">€</span>
-          </span>
-          <span class="counter-label">per annum saved</span>
-        </div>
-      </div>
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="prepend-text">~</span>
-            <span class="number number-counter" data-number="400">0</span>
-            <span class="append-text">%</span>
-          </span>
-          <span class="counter-label">increase in page views</span>
-        </div>
-      </div>
-      <div class="col-6 col-sm-6 mb-5 mb-lg-0 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-        <div class="counter-v1 text-center">
-          <span class="number-wrap">
-            <span class="number number-counter" data-number="200">0</span>
-            <span class="append-text">%</span>
-          </span>
-          <span class="counter-label">increase in visitors</span>
-        </div>
-      </div>
-
-
-
-      <div class="col-md-10 mt-5">
-        <br><br>
-        <h3 class="heading-h3 mb-0">Testimonials</h3>
-
-        <div class="testimonial-case">
-          <div class="testimonial-inner-bg">
-            <span class="quote">“</span>
-            <blockquote>
-              Darek did a great job. I only hear good things about it from others visiting the site. Newcommers can finally find meetings so easily and learn about them. The site is on top of the searching results when goolging for similar topics.
-            </blockquote>
-          </div>
-
-          <div class="testimonial-author-info">
-            <h3>Przemek.</h3>
-            <span class="d-block position">Anonymous AA member</span>
-          </div>
-        </div>
-
-        <div class="testimonial-case">
-          <div class="testimonial-inner-bg">
-            <span class="quote">“</span>
-            <blockquote>
-              As I do service in AA structures, I am frequently asked about our new site from other regional branches of polish speaking AA Fellowship. They all are in awe about our site and commend us greatly, asking about copying some ideas.
-            </blockquote>
-          </div>
-
-          <div class="testimonial-author-info">
-            <h3>Artur</h3>
-            <span class="d-block position">Anonymous AA member</span>
-          </div>
-        </div>
-
-      </div>
-      <div class="col-md-2 mt-4">
-      </div>
-
-
-
-    </div>
-  </div>
-</div>
-
-
-
-
-<div class="unslate_co--section  section-blue-bg" >
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <h2 class="heading-h2 mb-5">LAUNCHING FINAL WEBSITE 3.0</h2>
-      </div>
-      <div class="col-md-4"></div>
-
-      <div class="col-md-12">
-        <a href="https://www.aairlandia.com/" target="_blank" class="btn btn-outline-pill btn-custom-light">VIEW CURRENT LIVE PAGE</a>
-        <br><br>
-      </div>
-
-      <div class="col-md-6">
-        <p class="mb-5"><img src="assets/images/work_4_presentation1.png" alt="Image" class="img-fluid"></p>
-      </div>
-      <div class="col-md-6">
-        <p class="mb-5"><img src="assets/images/work_4_presentation3.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-      <div class="col-md-12">
-        <p class="mb-5"><img src="assets/images/work_4_presentation2.png" alt="Image" class="img-fluid"></p>
-      </div>
-
-
-
-
-      <div class="col-md-8">
-        <br><br>
-        <h3 class="heading-h3 mb-0">Confidentiality</h3>
-        <p>Some case studies in this portfolio are under non-disclosure agreements (NDAs). As such, I have masked some
-          information to protect the confidentiality of the projects. Please refrain from sharing this portfolio since
-          it contains some confidential information.</p>
-        <br><br><br><br>
-      </div>
-      <div class="col-md-4"></div>
-
-
-    </div>
-  </div>
-</div>
+</section>
+
+<section class="chapter">
+  <h2 id="reflection" tabindex="-1">Reflection</h2>
+  <p>Reducing the number of menu options still left visitors deciding which audience they belonged to. The more useful change was to let everyone start with the question they came to answer — where and when can I find a meeting?</p>
+</section>

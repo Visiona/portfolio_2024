@@ -1,0 +1,447 @@
+/* A single sticky bar follows the reader once the introduction scrolls away. */
+.site-header {
+  position: relative;
+}
+
+.study {
+  --gutter: clamp(1rem, 2vw, 1.5rem);
+  --reading-width: 46rem;
+}
+
+.study .case-hero-grid {
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.study-cover {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.study-summary,
+.study-facts,
+.study-metrics {
+  display: grid;
+  gap: var(--gutter);
+  margin-block: 0;
+}
+
+.study-summary {
+  gap: 0.875rem;
+  margin-top: 1.25rem;
+}
+
+.study dt {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.study dd {
+  margin: 0;
+}
+
+.study-summary strong {
+  margin-right: 0.25rem;
+  font: 700 1.625rem/1.2 var(--font-display);
+  color: var(--accent-dark);
+}
+
+.study-facts {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* In-page navigation. With JavaScript off the links stay visible. */
+.study-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-block: 1px solid var(--border);
+  box-shadow: var(--nav-shadow);
+}
+
+.study-nav .container,
+#study-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem clamp(1rem, 2vw, 2rem);
+}
+
+.study-nav .container {
+  position: relative;
+  justify-content: space-between;
+  min-height: 3.75rem;
+}
+
+.study-nav a,
+.study-nav button {
+  padding-block: 0.625rem;
+  color: var(--accent-dark);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.study-nav a:hover,
+.study-back,
+.study-nav a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.study-nav a[aria-current] {
+  color: var(--ink);
+  text-decoration-thickness: 3px;
+  text-decoration-color: var(--highlight);
+}
+
+.study-nav button {
+  border: none;
+  padding-inline: 0.5rem;
+  background: transparent;
+  cursor: pointer;
+}
+
+.study-nav button::after {
+  content: ' ▾';
+}
+
+.study-nav.is-open button::after {
+  content: ' ▴';
+}
+
+@media (max-width: 59.999rem) {
+  .study-nav:has(button[hidden]) {
+    position: relative;
+  }
+
+  .study-nav button:not([hidden]) + #study-links {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    max-height: 65dvh;
+    overflow: auto;
+    padding: 0.5rem 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--nav-shadow);
+  }
+
+  .study-nav.is-open button:not([hidden]) + #study-links {
+    display: grid;
+  }
+}
+
+/* Chapters share a left edge. Only evidence and comparisons use the full width. */
+.chapter {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+  padding-block: var(--section-space);
+}
+
+.chapter + .chapter {
+  border-top: 1px solid var(--border);
+}
+
+.chapter :is(p, ul, ol) {
+  max-width: var(--reading-width);
+}
+
+.chapter :is(p, ul, ol):last-child {
+  margin-bottom: 0;
+}
+
+.chapter :is(ul, ol) {
+  padding-inline-start: 1.5rem;
+}
+
+.chapter li + li {
+  margin-top: 0.4rem;
+}
+
+.chapter h3 {
+  margin-top: 1.75rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  text-wrap: balance;
+}
+
+.chapter h2 + h3,
+.reading-detail h3 {
+  margin-top: 0;
+}
+
+.chapter details {
+  margin-block: 1.25rem;
+  padding-inline: 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+
+.chapter details:last-child {
+  margin-bottom: 0;
+}
+
+.chapter summary {
+  padding-block: 0.875rem;
+  color: var(--accent-dark);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.chapter summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.chapter details[open] {
+  padding-bottom: 1.25rem;
+}
+
+.study-note {
+  font-size: 0.9375rem;
+}
+
+.archive-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+/* Evidence and captions */
+.evidence {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gutter);
+}
+
+.chapter :is(.evidence, .design-shot):not(:last-child) {
+  margin-bottom: 1.25rem;
+}
+
+.chapter .evidence > .design-shot {
+  margin: 0;
+}
+
+.study .design-shot {
+  overflow: hidden;
+  max-width: 54rem;
+  width: 100%;
+}
+
+.study .design-shot.wide {
+  max-width: var(--image-width);
+}
+
+.study .evidence .design-shot {
+  max-width: none;
+}
+
+.chapter > .evidence > .design-shot {
+  align-self: stretch;
+}
+
+.study .design-shot img,
+.study .design-shot video {
+  border-radius: 0;
+}
+
+.study .design-shot figcaption {
+  padding: 0.875rem 1rem;
+  color: var(--ink-soft);
+}
+
+.study .original-link,
+.study .image-preview {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border-radius: 0;
+  background: white;
+}
+
+.preview-frame {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.study .preview-label {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-weight: 700;
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0.5rem;
+  width: auto;
+  min-height: 2rem;
+  padding: 0.25rem 0.625rem;
+  background: #e1e9e3;
+  color: var(--accent-dark);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.study :is(.image-preview, .original-link) + figcaption {
+  min-height: 3.25rem;
+  padding-right: 9.5rem;
+}
+
+.study :is(.image-preview, .original-link):is(:hover, :focus-visible) > .preview-label {
+  color: #fff;
+  background: var(--accent-dark);
+  text-decoration: underline;
+}
+
+.study .design-shot:has(:focus-visible) {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 3px;
+}
+
+.study .image-preview:is(:hover, :focus-visible) {
+  box-shadow: none;
+}
+
+.study .small-detail img {
+  max-width: 352px;
+  margin: 1rem auto;
+}
+
+.study .tall img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Leave space for the native controls below the very wide character counter. */
+.study .counter-demo video {
+  height: clamp(12rem, 24vw, 16rem);
+  object-fit: contain;
+  background: #202823;
+}
+
+/* Zdrój's 1400 × 928 export contains two 454px screens. Show each at
+   the same scale as the original page. Enlargement uses the entire file. */
+.study .original-home img {
+  aspect-ratio: 1 / 1.15;
+  object-fit: cover;
+  object-position: top;
+}
+
+.study .proposed-home .preview-frame,
+.reading-crop {
+  display: block;
+  position: relative;
+  aspect-ratio: 1 / 1.15;
+}
+
+.study .proposed-home img,
+.reading-crop img {
+  position: absolute;
+  max-width: none;
+  width: 308%;
+  top: -9.4%;
+  left: -47.8%;
+}
+
+.reading-detail {
+  display: grid;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0 0;
+}
+
+.reading-crop {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.reading-crop img {
+  left: -160.8%;
+}
+
+/* Process comparison, outcomes and onward navigation */
+.comparison-table {
+  width: min(100%, 56rem);
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.comparison-table :is(th, td) {
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.comparison-table th {
+  background: var(--bg-soft);
+}
+
+.study-metrics {
+  margin-block: 1.5rem;
+  padding: var(--gutter);
+  background: var(--bg-soft);
+  border-radius: var(--radius-md);
+}
+
+.study-metrics div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.study-metrics dd {
+  color: var(--accent-dark);
+  font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.15 var(--font-display);
+}
+
+@media (min-width: 48rem) {
+  .study-facts,
+  .study-metrics {
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  }
+
+  .evidence {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .study .meeting-list img {
+    aspect-ratio: 1022 / 776;
+  }
+
+  .study .field-states img {
+    aspect-ratio: 833 / 356;
+    object-fit: contain;
+  }
+
+  .reading-detail {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+}
+
+@media (max-width: 29rem) {
+  .study .preview-label {
+    position: static;
+    align-self: flex-end;
+    margin: 0.375rem;
+  }
+
+  .study :is(.image-preview, .original-link) + figcaption {
+    padding-right: 1rem;
+  }
+}
+
+.preview-label::after {
+  content: '⤢';
+}

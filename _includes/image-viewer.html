@@ -1,0 +1,10 @@
+<dialog class="image-viewer" aria-label="Enlarged image">
+  <form method="dialog" class="viewer-controls">
+    <button type="button" data-zoom-out aria-label="Zoom out">−</button>
+    <output aria-label="Image zoom">100%</output>
+    <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+    <button type="submit" autofocus>Close</button>
+  </form>
+  <div class="viewer-scroll" tabindex="0" role="region" aria-label="Image detail"></div>
+</dialog>
+<script src="{{ '/assets/js/image-viewer.js' | relative_url }}" defer></script>

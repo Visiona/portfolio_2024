@@ -1,5 +1,5 @@
 <header class="site-header" data-header>
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Dariusz Biskupski, home">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="DB Dariusz Biskupski, home">
     <span class="brand-mark" aria-hidden="true">DB</span>
     <span class="brand-name">Dariusz Biskupski</span>
   </a>
@@ -29,3 +29,7 @@
     <a href="{{ '/#contact' | relative_url }}">Contact</a>
   </nav>
 </header>
+<!-- Initialise before the main content paints to keep the mobile header stable. -->
+<script>
+  {% include navigation.js %}
+</script>

@@ -1,0 +1,23 @@
+{% assign base = '/assets/images/' | append: include.file | relative_url %}
+<figure class="design-shot{% if include.style %} {{ include.style }}{% endif %}"
+  {% if include.style == 'wide' %}style="--image-width: {{ include.width }}px"{% endif %}>
+  <a class="original-link" href="{{ base }}.{{ include.original | default: 'png' }}">
+    <span class="preview-frame">
+      <img
+        src="{{ base }}.webp"
+        {% if include.small %}
+        srcset="{{ base }}-640.webp 640w, {{ base }}.webp {{ include.width }}w"
+        sizes="{% if include.style == 'wide' %}(min-width: 78rem) 76rem{% else %}(min-width: 48rem) 48vw{% endif %}, calc(100vw - 2rem)"
+        {% endif %}
+        {% if include.chart %}class="research-chart"{% endif %}
+        alt="{{ include.alt | escape }}"
+        width="{{ include.width }}"
+        height="{{ include.height }}"
+        loading="lazy"
+        decoding="async"
+      />
+    </span>
+    <span class="preview-label">Enlarge image</span>
+  </a>
+  <figcaption>{{ include.caption | default: include.alt | escape }}</figcaption>
+</figure>

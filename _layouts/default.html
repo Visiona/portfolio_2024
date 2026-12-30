@@ -13,26 +13,33 @@
       content="{{ page.description | default: site.description | strip_newlines | escape }}"
     />
     <meta name="theme-color" content="#f5f7f3" />
-    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any" />
+    <link rel="canonical" href="{{ page.canonical_path | default: page.url | absolute_url }}" />
 
-    <script>
-      document.documentElement.classList.add('js')
-    </script>
     <link
       rel="stylesheet"
       href="{{ '/assets/css/style.css' | relative_url }}"
     />
 
+    {% if page.project %}
+    <link rel="stylesheet" href="{{ '/assets/css/study.css' | relative_url }}" />
+    {% endif %}
+    {% if page.cover %}
+    <link rel="preload" as="image" media="(width < 48rem)" href="/assets/images/{{ page.cover }}-640.webp" fetchpriority="high" />
+    <link rel="preload" as="image" media="(min-width: 48rem)" href="/assets/images/{{ page.cover }}.webp" fetchpriority="high" />
+    {% endif %}
     {% if page.preload_hero %}
     <link
       rel="preload"
       as="image"
       href="{{ '/assets/images/hero-workspace-640.webp' | relative_url }}"
       imagesrcset="
+        {{ '/assets/images/hero-workspace-384.webp' | relative_url }} 384w,
         {{ '/assets/images/hero-workspace-640.webp' | relative_url }} 640w,
         {{ '/assets/images/hero-workspace-960.webp' | relative_url }} 960w
       "
-      imagesizes="(min-width: 48rem) 38vw, calc(100vw - 2rem)"
+      imagesizes="(min-width: 78rem) 32rem, (min-width: 48rem) 42vw, calc(100vw - 2rem)"
       fetchpriority="high"
     />
     {% endif %}
@@ -45,8 +52,12 @@
 
     {% include navigation.html %}
 
-    <main id="main" tabindex="-1">{{ content }}</main>
+    <main id="main" tabindex="-1"{% if page.cover %} class="case-study"{% endif %}>{{ content }}</main>
 
     {% include footer.html %}
+
+    {% if page.project or page.cover or content contains 'class="design-shot' %}
+      {% include image-viewer.html %}
+    {% endif %}
   </body>
 </html>
